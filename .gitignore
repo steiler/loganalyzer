@@ -1,2 +1,4 @@
 loganalyzer
 dist/
+sample01.log.viewstate.json
+.vscode/launch.json
