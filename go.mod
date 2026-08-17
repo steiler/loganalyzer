@@ -3,9 +3,9 @@ module loganalyzer
 go 1.25.0
 
 require (
-	github.com/sdcio/sdc-protos v0.0.53
+	github.com/sdcio/sdc-protos v0.0.54
 	github.com/spf13/cobra v1.10.2
-	google.golang.org/protobuf v1.36.11
+	google.golang.org/protobuf v1.36.12
 )
 
 require (
